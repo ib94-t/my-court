@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="MY COURT — The Basketball Collection. Your game. Your legacy.">
+
+    <title>MY COURT — Elite Basketball Collection</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            MY<span>COURT</span><small>®</small>
+        </a>
+
+        <nav class="navigation" aria-label="Navigation principale">
+            <a href="#home">HOME</a>
+            <a href="#team">THE TEAM</a>
+            <a href="#collection">PLAYERS</a>
+        </nav>
+
+        <div class="season-label">
+            <span class="status-dot"></span>
+            SEASON 2026 / 2027
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    <span></span>
+                    THE BASKETBALL COLLECTION
+                </span>
+
+                <h1>
+                    YOUR GAME.
+                    <span>YOUR LEGACY.</span>
+                </h1>
+
+                <p>
+                    Every player has a story.
+                    Every game creates a legacy.
+                    Welcome to our court.
+                </p>
+
+                <a href="#collection" class="hero-button">
+                    DISCOVER THE PLAYERS
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>MY COURT</span>
+                <span>EST. 2026</span>
+            </div>
+
+        </section>
+
+
+        <!-- TEAM SECTION -->
+        <section class="team-section" id="team">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">ONE TEAM. ONE FAMILY.</span>
+                    <h2>MEET THE <span>TEAM.</span></h2>
+                </div>
+
+                <p>
+                    More than players.<br>
+                    We are a family.
+                </p>
+
+            </div>
+
+            <div class="team-photo">
+
+                <img
+                    src="images/equipe.jpeg"
+                    alt="Photo de toute notre équipe de basketball"
+                    loading="lazy"
+                >
+
+                <div class="team-overlay">
+
+                    <div>
+                        <span>UNITED BY BASKETBALL</span>
+                        <h3>MY COURT FAMILY</h3>
+                    </div>
+
+                    <span class="team-number">MC — 001</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLAYER COLLECTION -->
+        <section class="collection" id="collection">
+
+            <div class="collection-heading">
+
+                <div>
+                    <span class="eyebrow">THE ELITE COLLECTION</span>
+                    <h2>OUR <span>PLAYERS.</span></h2>
+
+                    <p>
+                        Discover the talent. Explore the game.
+                    </p>
+                </div>
+
+                <div class="collection-counter">
+                    <strong id="total">20</strong>
+                    <span>PLAYER CARDS</span>
+                </div>
+
+            </div>
+
+
+            <!-- LES 20 CARTES SONT GÉNÉRÉES EN JAVASCRIPT -->
+            <div
+                class="cards-container"
+                id="cardsContainer"
+                aria-live="polite"
+            ></div>
+
+
+            <div class="collection-footer">
+                <span>MY COURT — PLAYER DATABASE</span>
+                <span>BUILT FOR THE GAME.</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            MY<span>COURT</span><small>®</small>
+        </a>
+
+        <p>
+            THE GAME IS OUR PASSION. THE COURT IS OUR HOME.
+        </p>
+
+        <span class="copyright">
+            © 2026 MY COURT — ALL RIGHTS RESERVED.
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
